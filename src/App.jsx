@@ -64,7 +64,7 @@ function App() {
             </div>
           </a>
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER_TWO}?text=${encodeURIComponent("Hola, quiero recibir mi bonificacion.")}`}
+            href={`https://wa.me/${WHATSAPP_NUMBER_TWO}?text=${encodeURIComponent("Hola, quiero mi usuario!!")}`}
             className="relative group flex justify-center mt-2"
           >
             <div className="absolute inset-0 bg-green-500 rounded-2xl blur-xl opacity-60 group-hover:opacity-100 animate-pulse transition duration-500"></div>
