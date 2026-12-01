@@ -93,7 +93,7 @@ function App() {
             Tu cuenta lista en 1 minuto.
           </span>
           <span className="text-white font-bold text-xl">
-            Atencion las 24hs.
+            Atencion las 24hs
           </span>
         </p>
 
