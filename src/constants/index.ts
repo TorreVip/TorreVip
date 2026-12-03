@@ -43,6 +43,6 @@ export const GAMES = [
   },
 ];
 
-export const WHATSAPP_NUMBER_ONE = "+543518684227";
+export const WHATSAPP_NUMBER_ONE = "+543518660618";
 export const WHATSAPP_NUMBER_TWO = "+543518684182";
 export const WHATSAPP_NUMBER_SUPPORT = "+543518684094";
